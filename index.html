@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quán Ăn Nhà Mình – Cơm và món nhậu</title>
+<meta name="description" content="Quán ăn gia đình: cơm trưa, món nhậu, giao hàng tận nơi. Xem thực đơn, giờ mở cửa và đặt bàn.">
+<style>
+  :root {
+    --bg: #fbf7ef;
+    --ink: #2a1f17;
+    --muted: #6d5e50;
+    --accent: #b8321f;
+    --leaf: #2f5d3a;
+    --line: #e4d9c6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 6vw; border-bottom: 1px solid var(--line);
+    position: sticky; top: 0; background: var(--bg); z-index: 5;
+  }
+  .logo { font-weight: 700; font-size: 1.2rem; color: var(--accent); }
+  nav a { margin-left: 18px; color: var(--ink); text-decoration: none; font-size: .95rem; }
+  nav a:hover { color: var(--accent); }
+  .hero { padding: 72px 6vw 56px; max-width: 880px; }
+  .hero h1 { font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.15; margin-bottom: 16px; }
+  .hero p { font-size: 1.1rem; color: var(--muted); max-width: 560px; margin-bottom: 28px; }
+  .btn {
+    display: inline-block; background: var(--accent); color: #fff;
+    padding: 13px 26px; border-radius: 6px; text-decoration: none; font-weight: 600;
+  }
+  .btn.alt { background: transparent; color: var(--ink); border: 1px solid var(--ink); margin-left: 10px; }
+  section { padding: 48px 6vw; max-width: 880px; }
+  h2 { font-size: 1.7rem; margin-bottom: 20px; }
+  .menu li {
+    list-style: none; display: flex; justify-content: space-between; gap: 16px;
+    padding: 14px 0; border-bottom: 1px dashed var(--line);
+  }
+  .menu small { display: block; color: var(--muted); }
+  .price { font-weight: 700; color: var(--leaf); white-space: nowrap; }
+  .info { display: grid; gap: 14px; }
+  .info b { display: inline-block; min-width: 110px; }
+  footer { padding: 28px 6vw; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--leaf); outline-offset: 2px; }
+  @media (max-width: 520px) {
+    nav a { margin-left: 10px; font-size: .85rem; }
+    .btn.alt { margin: 10px 0 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Quán Ăn Nhà Mình</div>
+  <nav>
+    <a href="#thuc-don">Thực đơn</a>
+    <a href="#lien-he">Liên hệ</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <h1>Cơm nóng, canh ngọt, như ăn ở nhà.</h1>
+    <p>Quán nấu mỗi ngày với nguyên liệu mua buổi sáng. Ghé ăn tại quán hoặc gọi để giao tận nơi.</p>
+    <a class="btn" href="tel:0900000000">Gọi đặt bàn: 0900 000 000</a>
+    <a class="btn alt" href="#thuc-don">Xem thực đơn</a>
+  </div>
+
+  <section id="thuc-don">
+    <h2>Thực đơn</h2>
+    <ul class="menu">
+      <li><div>Cơm sườn nướng<small>Kèm trứng ốp la, đồ chua</small></div><span class="price">45.000đ</span></li>
+      <li><div>Cá kho tộ<small>Ăn với cơm trắng</small></div><span class="price">60.000đ</span></li>
+      <li><div>Canh chua cá lóc<small>Phần cho 2 người</small></div><span class="price">90.000đ</span></li>
+      <li><div>Gà nướng muối ớt<small>Nửa con</small></div><span class="price">150.000đ</span></li>
+      <li><div>Rau muống xào tỏi</div><span class="price">35.000đ</span></li>
+      <li><div>Trà đá, nước ngọt</div><span class="price">10.000đ</span></li>
+    </ul>
+  </section>
+
+  <section id="lien-he">
+    <h2>Giờ mở cửa và địa chỉ</h2>
+    <div class="info">
+      <div><b>Giờ mở cửa:</b> 10:00 – 22:00, mỗi ngày</div>
+      <div><b>Địa chỉ:</b> 123 Đường Ví Dụ, Quận 1, TP. Hồ Chí Minh</div>
+      <div><b>Điện thoại:</b> <a href="tel:0900000000">0900 000 000</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Quán Ăn Nhà Mình. Thông tin trong trang là mẫu, hãy thay bằng thông tin thật của quán.</footer>
+
+</body>
+</html>
